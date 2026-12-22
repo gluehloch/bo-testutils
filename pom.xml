@@ -11,13 +11,13 @@
 
     <groupId>de.betoffice</groupId>
     <artifactId>betoffice-testutils</artifactId>
-    <version>1.4.3</version>
+    <version>1.4.4-SNAPSHOT</version>
     <name>betoffice test utilities</name>
     <description>betoffice test utilities</description>
     <scm>
         <connection>scm:git:https://github.com/gluehloch/bo-testutils</connection>
         <developerConnection>scm:git:git@github.com:gluehloch/bo-testutils.git</developerConnection>
-      <tag>v1.4.3</tag>
+      <tag>HEAD</tag>
   </scm>
 
     <dependencies>
