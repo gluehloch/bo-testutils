@@ -17,8 +17,8 @@
     <scm>
         <connection>scm:git:https://github.com/gluehloch/bo-testutils</connection>
         <developerConnection>scm:git:git@github.com:gluehloch/bo-testutils.git</developerConnection>
-      <tag>v1.4.3</tag>
-  </scm>
+        <tag>v1.4.3</tag>
+    </scm>
 
     <dependencies>
         <dependency>
