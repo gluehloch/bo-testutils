@@ -6,7 +6,12 @@
     </properties>
     <body>
         <!-- Under construction -->
-        
+        <release version="betoffice-testutils-1.4.3" date="2026-12-??" description="Community Shortname Fix">
+            <action dev="andrewinkler" type="update" date="2026-12-16">
+                Ersetzung von 'TDKB 2010/2012' durch 'TDKB-2010-2012'.
+            </action>
+        </release>
+
         <!-- RELEASED -->
         <release version="betoffice-testutils-1.4.2" date="2026-04-03" description="Dependency update">
             <action dev="andrewinkler" type="update" date="2025-12-22">
