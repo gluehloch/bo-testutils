@@ -14,6 +14,10 @@
     <version>1.4.3</version>
     <name>betoffice test utilities</name>
     <description>betoffice test utilities</description>
+    <scm>
+        <connection>scm:git:https://github.com/gluehloch/bo-testutils</connection>
+        <developerConnection>scm:git:git@github.com:gluehloch/bo-testutils.git</developerConnection>
+    </scm>
 
     <dependencies>
         <dependency>
@@ -41,9 +45,4 @@
             <scope>compile</scope>
         </dependency>
     </dependencies>
-
-
-  <scm>
-    <tag>v1.4.3</tag>
-  </scm>
 </project>
